@@ -97,6 +97,6 @@ When building predictive models, split train and test sets chronologically and u
 
 ## Source and License
 
-- **Data source:** _(to be added)_
-- **Preprocessing steps:** _(to be added)_
+- **Data source:** https://github.com/nthohuynh/DEFI/blob/main/crawldata/preprocessed_result.csv
+- **Preprocessing steps:** https://github.com/nthohuynh/DEFI/blob/main/crawldata/preprocessed_result.csv
 - **License:** _(to be added, subject to the original source's terms)_
