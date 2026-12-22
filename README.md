@@ -55,25 +55,6 @@ A daily dataset on the Bitcoin market and network, covering price, blockchain ac
 | `Bitcoin Tweets` | Daily number of tweets about Bitcoin |
 | `Google Trends to Bitcoin` | Google search interest indicator |
 
-## Data Quality
-
-**Missing values**
-
-| Column | Missing rows | Notes |
-|---|---|---|
-| `Bitcoin Tweets` | 1,556 | First value 9 April 2014, last value 14 March 2023 |
-| `Bitcoin Active Addresses` | 22 | |
-| `Google Trends to Bitcoin` | 7 | 28 April 2025 to 4 May 2025 |
-| `Bitcoin Top100ToTotal` | 6 | |
-| `Bitcoin Block Time` | 1 | 11 July 2017 |
-
-**Known issues**
-
-- The date series is not continuous: 373 days are missing (257 in 2011 and 116 in 2012).
-- `Bitcoin Top100ToTotal` has 16 values above 100 (maximum 2,245,646), which is invalid if the unit is percent. Remove or interpolate these values.
-- `Google Trends to Bitcoin` reaches 616.867, outside the usual 0–100 Google Trends scale. Check how it was normalized.
-- Several variables span many orders of magnitude (price, hashrate, difficulty). Consider log transforms or percentage changes.
-
 ## Usage
 
 ```python
