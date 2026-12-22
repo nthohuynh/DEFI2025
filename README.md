@@ -100,3 +100,21 @@ When building predictive models, split train and test sets chronologically and u
 - **Data source:** https://github.com/nthohuynh/DEFI/blob/main/crawldata/preprocessed_result.csv
 - **Preprocessing steps:** https://github.com/nthohuynh/DEFI/blob/main/crawldata/preprocessed_result.csv
 - **License:** _(to be added, subject to the original source's terms)_
+## Publications
+- An Empirical Study on Bitcoin Price Prediction using Deep Learning
+ ## BibTex
+ @inproceedings{Huynh2025Bitcoin,
+  title     = {An Empirical Study on Bitcoin Price Prediction
+               using Deep Learning},
+  author    = {Huynh, Ngoc Tho and
+               Ha, Thi Minh Phuong and
+               Nguyen, Duy Khanh and
+               Dao, Khanh Duy and
+               Dang, Thi Kim Ngan},
+  booktitle = {Proceedings of the Defi2025 Conference},
+  volume    = {2},
+  year      = {2025},
+  address   = {Da Nang, Vietnam},
+  publisher = {Vietnam-Korea University of Information and
+               Communication Technology, The University of Da Nang}
+}
